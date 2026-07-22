@@ -1,0 +1,22 @@
+name: New Repository Request
+description: Request a new internal repository
+title: "[REPO REQUEST] auto populated, don't change"
+labels: ["repo-request"]
+body:
+  - type: input
+    id: repo-name
+    attributes:
+      label: Repository Name
+      description: Name for the new repository
+      placeholder: "[repository name]"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Repository Description
+      description: Brief description of what this repository will contain
+      placeholder: "Add description"
+    validations:
+      required: true
